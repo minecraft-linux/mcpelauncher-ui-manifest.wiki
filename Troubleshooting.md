@@ -9,7 +9,7 @@ If the launcher still crashes, it's possible you are trying to download a beta v
 
 You must have purchased Minecraft on the account you're trying to use.
 
-In some cases, you may need to [clear the launcher data](#clearing-the-launcher-data).
+In some cases, you may need to [clear the launcher data](#clearing-the-launcher-ui-data).
 
 ## Clearing the launcher UI data
 
