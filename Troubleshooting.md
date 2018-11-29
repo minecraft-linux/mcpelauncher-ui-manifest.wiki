@@ -11,7 +11,7 @@ You must have purchased Minecraft on the account you're trying to use.
 
 In some cases, you may need to [clear the launcher data](#clearing-the-launcher-data).
 
-## Clearing the launcher data
+## Clearing the launcher UI data
 
 Run the following commands:
 ```
