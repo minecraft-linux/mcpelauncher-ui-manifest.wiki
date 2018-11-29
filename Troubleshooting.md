@@ -1,3 +1,9 @@
+## Table of contents
+- [Could not find the game launcher](https://github.com/minecraft-linux/mcpelauncher-ui-manifest/wiki/Troubleshooting#could-not-find-the-game-launcher)
+- [The launcher crashes when I press Download and Play](https://github.com/minecraft-linux/mcpelauncher-ui-manifest/wiki/Troubleshooting#the-launcher-crashes-when-i-press-download-and-play)
+- [Clearing the launcher UI data](https://github.com/minecraft-linux/mcpelauncher-ui-manifest/wiki/Troubleshooting#clearing-the-launcher-ui-data)
+- [No audio in the game launcher](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#no-audio)
+
 ## Could not find the game launcher
 This may happen when the game launcher has not been installed or set properly. The launcher (mcpelauncher-client) must be available in the PATH variable for the launcher to work.
 If you are compiling from sources and do not want to install the launcher, please set the GAME_LAUNCHER_PATH at compile time with cmake (eg. `cmake -DGAME_LAUNCHER_PATH=/home/paul/mcpelauncher/build/mcpelauncher-client ..`, make sure that this is the path to the directory containing the binary, and not the binary itself). Otherwise make sure the launcher is properly installed in your system.
