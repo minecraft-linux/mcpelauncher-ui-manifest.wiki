@@ -15,7 +15,7 @@ In some cases, you may need to [clear the launcher data](#clearing-the-launcher-
 
 Run the following commands:
 ```
-rm -rf "~/.config/Minecraft Linux Launcher"
-rm -rf "~/.local/share/Minecraft Linux Launcher"
-rm -rf "~/.cache/Minecraft Linux Launcher"
+rm -rf ~/.config/Minecraft\ Linux\ Launcher
+rm -rf ~/.local/share/Minecraft\ Linux\ Launcher
+rm -rf ~/.cache/Minecraft\ Linux\ Launcher
 ```
