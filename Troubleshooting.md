@@ -2,6 +2,8 @@
 - [Could not find the game launcher](https://github.com/minecraft-linux/mcpelauncher-ui-manifest/wiki/Troubleshooting#could-not-find-the-game-launcher)
 - [The launcher crashes when I press Download and Play](https://github.com/minecraft-linux/mcpelauncher-ui-manifest/wiki/Troubleshooting#the-launcher-crashes-when-i-press-download-and-play)
 - [Clearing the launcher UI data](https://github.com/minecraft-linux/mcpelauncher-ui-manifest/wiki/Troubleshooting#clearing-the-launcher-ui-data)
+- [Graphics performance issues (software rendering)](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#graphics-performance-issues-software-rendering)
+- [MSA daemon could not be found](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#msa-daemon-could-not-be-found)
 - [No audio in the game launcher](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#no-audio)
 
 ## Could not find the game launcher
