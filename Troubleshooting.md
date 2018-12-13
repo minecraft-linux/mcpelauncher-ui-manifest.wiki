@@ -6,6 +6,7 @@
 - [MSA daemon could not be found](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#msa-daemon-could-not-be-found)
 - [No audio in the game launcher](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#no-audio)
 - [1.8 does not work and crashes with `failed to locate madvise`](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#18-does-not-work-and-crashes-with-failed-to-locate-madvise)
+- [Obtaining the game log](https://github.com/minecraft-linux/mcpelauncher-ui-manifest/wiki/Troubleshooting#obtaining-the-game-log)
 
 ## Could not find the game launcher
 This may happen when the game launcher has not been installed or set properly. The launcher (mcpelauncher-client) must be available in the PATH variable for the launcher to work.
@@ -28,3 +29,7 @@ rm -rf ~/.config/Minecraft\ Linux\ Launcher
 rm -rf ~/.local/share/Minecraft\ Linux\ Launcher
 rm -rf ~/.cache/Minecraft\ Linux\ Launcher
 ```
+
+## Obtaining the game log
+In order to be able to view the game log, in the launcher press the gear in the top right corner and check the "Show log when starting the game" option. This will show a log and update it in realtime. You can copy it by pressing the icon in the top-right corner of the log window.
+Additionally, the log will be shown if the game crashes.
