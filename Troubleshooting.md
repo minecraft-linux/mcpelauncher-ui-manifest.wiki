@@ -5,6 +5,7 @@
 - [Graphics performance issues (software rendering)](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#graphics-performance-issues-software-rendering)
 - [MSA daemon could not be found](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#msa-daemon-could-not-be-found)
 - [No audio in the game launcher](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#no-audio)
+- [Updating the launcher](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#updating-the-launcher)
 - [1.8 does not work and crashes with `failed to locate madvise`](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#18-does-not-work-and-crashes-with-failed-to-locate-madvise)
 - [Obtaining the game log](https://github.com/minecraft-linux/mcpelauncher-ui-manifest/wiki/Troubleshooting#obtaining-the-game-log)
 
