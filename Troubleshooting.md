@@ -1,4 +1,5 @@
 ## Table of contents
+- [Running the troubleshooter](https://github.com/minecraft-linux/mcpelauncher-ui-manifest/wiki/Troubleshooting/_edit#running-the-troubleshooter)
 - [Could not find the game launcher](https://github.com/minecraft-linux/mcpelauncher-ui-manifest/wiki/Troubleshooting#could-not-find-the-game-launcher)
 - [The launcher crashes when I press Download and Play](https://github.com/minecraft-linux/mcpelauncher-ui-manifest/wiki/Troubleshooting#the-launcher-crashes-when-i-press-download-and-play)
 - [Clearing the launcher UI data](https://github.com/minecraft-linux/mcpelauncher-ui-manifest/wiki/Troubleshooting#clearing-the-launcher-ui-data)
@@ -9,6 +10,9 @@
 - [1.8 does not work and crashes with `failed to locate madvise`](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#18-does-not-work-and-crashes-with-failed-to-locate-madvise)
 - [Obtaining the game log](https://github.com/minecraft-linux/mcpelauncher-ui-manifest/wiki/Troubleshooting#obtaining-the-game-log)
 - [File picking doesn't work or crashes](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#file-picking-doesnt-work-or-crashes)
+
+## Running the troubleshooter
+Click the gear icon (settings) in the top right corner of the Qt launcher window, and press the [Run troubleshooter] button.
 
 ## Could not find the game launcher
 This may happen when the game launcher has not been installed or set properly. The launcher (mcpelauncher-client) must be available in the PATH variable for the launcher to work.
